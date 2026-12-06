@@ -1,0 +1,27 @@
+{
+  "username": "nishadivya717-afk",
+  "name": "Divya",
+  "intro": "Aspiring Full Stack Developer | Python | React.js",
+  "location": "Chennai, Tamil Nadu, India",
+  "education": "BCA Graduate (2025)",
+  "portfolio_url": "https://divya-developer.netlify.app/",
+  "skills": ["Python", "Django (Basic)", "HTML", "CSS", "JavaScript", "React.js", "SQL"],
+  "interests": ["Frontend Development", "Backend Development", "Full Stack Development"],
+  "featured_repos": [],
+  "max_repos": 4,
+  "portrait": "assets/portrait.jpg",
+  "theme": {
+    "bg": "#050807",
+    "panel": "#0b120e",
+    "border": "#1c3326",
+    "accent": "#39ff14",
+    "accent_soft": "#1f9e4a",
+    "text": "#f2fff5",
+    "muted": "#9bb5a5"
+  },
+  "fonts": {
+    "display": "fonts/Poppins-Bold.ttf",
+    "body": "fonts/Inter-Regular.otf",
+    "strong": "fonts/Inter-SemiBold.otf"
+  }
+}
