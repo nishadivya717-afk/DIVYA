@@ -15,12 +15,12 @@
 </style>
 <defs><clipPath id="clip"><rect width="900" height="210" rx="18"/></clipPath><radialGradient id="glow"><stop offset="0" stop-color="#39ff14" stop-opacity=".22"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#39ff14" stroke-opacity=".06"/></pattern></defs>
 <g clip-path="url(#clip)"><rect width="900" height="210" fill="#050807"/><rect width="900" height="210" fill="url(#grid)"/><g class="drift"><ellipse cx="738" cy="42" rx="342" ry="158" fill="url(#glow)"/></g>
-<g class="rise" style="animation-delay:2.20s">
+<g class="rise" style="animation-delay:2.45s">
 <text x="32" y="36" class="strong" font-size="11.0" fill="#39ff14" text-anchor="start" letter-spacing="3">FEATURED REPOSITORY</text>
 <text x="32" y="72" class="display" font-size="27.0" fill="#f2fff5" text-anchor="start" >divya-portfolio</text>
 <text x="32" y="103" class="body" font-size="16.0" fill="#9bb5a5" text-anchor="start" >No description provided.</text>
 </g>
-<g class="rise" style="animation-delay:2.35s">
+<g class="rise" style="animation-delay:2.60s">
 <circle cx="37" cy="157" r="5" fill="#39ff14" opacity="1"/>
 <text x="49" y="162" class="strong" font-size="14.0" fill="#f2fff5" text-anchor="start" >TypeScript 97.4%</text>
 <circle cx="200.0537109375" cy="157" r="5" fill="#39ff14" opacity="0.72"/>
