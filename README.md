@@ -5,8 +5,8 @@
 <a name="tech-stack"></a>
 <p align="center"><img src="./cards/stack.svg" width="100%" alt="Skills: Python, Django (Basic), HTML, CSS, JavaScript, React.js, SQL"></p>
 <p align="center"><a href="https://github.com/nishadivya717-afk"><img src="./cards/stats.svg" width="100%" alt="GitHub contribution statistics"></a></p>
-<p align="center"><a href="https://github.com/nishadivya717-afk/django"><img src="./cards/repo-django.svg" width="100%" alt="Repository django"></a></p>
 <p align="center"><a href="https://github.com/nishadivya717-afk/DIVYA"><img src="./cards/repo-DIVYA.svg" width="100%" alt="Repository DIVYA"></a></p>
+<p align="center"><a href="https://github.com/nishadivya717-afk/django"><img src="./cards/repo-django.svg" width="100%" alt="Repository django"></a></p>
 <p align="center"><a href="https://github.com/nishadivya717-afk/tutorcen-website"><img src="./cards/repo-tutorcen-website.svg" width="100%" alt="Repository tutorcen-website"></a></p>
 <p align="center"><a href="https://github.com/nishadivya717-afk/divya-portfolio"><img src="./cards/repo-divya-portfolio.svg" width="100%" alt="Repository divya-portfolio"></a></p>
 <p align="center"><a href="https://github.com/nishadivya717-afk"><img src="./cards/graph.svg" width="100%" alt="GitHub contribution graph"></a></p>
